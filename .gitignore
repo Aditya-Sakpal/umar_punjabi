@@ -1,0 +1,14 @@
+# Environment / secrets
+.env
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Runtime logs / generated data
+live_orders.jsonl
